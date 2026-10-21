@@ -21,6 +21,13 @@ The description is stored HTML, and the detail page draws it through the
 framework's `rich_text` filter, which keeps the formatting and drops
 scripts, event handlers and `javascript:` links.
 
+Every page it overrides draws the project's stored link and image through
+the framework's `safe_url` filter, so an address that is not `http`,
+`https`, `mailto` or a path on the site renders as an empty `href` or
+`src` instead of running. The `projects` form refuses such an address, and
+the form this feature ships then shows what was typed, research fields
+included, with the messages the refusal flashed.
+
 ## Use it in a product
 
 ```bash

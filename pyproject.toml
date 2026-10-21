@@ -12,7 +12,8 @@ license-files = ["COPYING", "COPYING.LESSER"]
 
 dependencies = [
     # The rich_text filter the detail page draws a project's stored
-    # description with lives in the framework since 1.20.0.
+    # description with lives in the framework since 1.20.0, and so does
+    # the safe_url filter the pages draw its link and image with.
     "splent_framework>=1.20.0",
 ]
 
