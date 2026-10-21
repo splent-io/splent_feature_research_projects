@@ -40,14 +40,17 @@ archetype = "full"
 
 [tool.splent.contract.provides]
 routes     = []
-blueprints = []
+blueprints = ["research_projects_bp"]
 models     = []
 commands   = ["hello"]
-hooks      = ["layout.authenticated_sidebar", "layout.scripts"]
+hooks      = []
 services   = ["ResearchProjectsService"]
 signals    = []
 translations = ["es"]
 docker     = []
+
+[tool.splent.contract.provides.commands_help]
+hello = { usage = "", help = "Example command, replace it with your own." }
 
 [tool.splent.contract.requires]
 features = ["media", "projects"]
@@ -58,8 +61,8 @@ signals  = []
 services  = ["ResearchProjectsService"]
 templates = ["projects/admin/form.html", "projects/admin/list.html", "projects/detail.html", "projects/list.html", "research_projects/index.html"]
 models    = []
-hooks     = ["layout.authenticated_sidebar", "layout.scripts"]
-routes    = false
+hooks     = []
+routes    = true
 
 [tool.splent.refinement]
 refines = "splent_feature_projects"
