@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "splent_feature_research_projects"
-version = "0.4.0"
+version = "0.4.1"
 readme = "README.md"
 requires-python = ">=3.13"
 license = "LGPL-3.0-or-later"
@@ -44,7 +44,8 @@ docker     = []
 hello = { usage = "", help = "Example command, replace it with your own." }
 
 [tool.splent.contract.requires]
-features = ["media", "projects"]
+features = ["projects"]
+features_optional = ["media"]
 env_vars = []
 signals  = []
 
