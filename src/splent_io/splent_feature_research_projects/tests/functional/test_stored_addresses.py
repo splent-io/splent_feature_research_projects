@@ -106,7 +106,7 @@ def test_the_form_shows_what_was_typed_after_a_refused_link(test_client):
         },
     )
 
-    assert response.status_code == 200
+    assert response.status_code == 400
     html = response.get_data(as_text=True)
     assert _translated(test_client, LINK_REFUSED) in html
     assert 'value="Open Data"' in html
