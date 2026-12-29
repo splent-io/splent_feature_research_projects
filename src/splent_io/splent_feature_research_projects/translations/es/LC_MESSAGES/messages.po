@@ -51,12 +51,10 @@ msgid "Period"
 msgstr "Periodo"
 
 #: src/splent_io/splent_feature_research_projects/templates/projects/detail.html:52
-msgid "Partners"
-msgstr "Socios"
 
 #: src/splent_io/splent_feature_research_projects/templates/projects/detail.html:55
 msgid "Role"
-msgstr "Papel"
+msgstr "Rol"
 
 #: src/splent_io/splent_feature_research_projects/templates/projects/detail.html:60
 msgid "More info"
@@ -90,3 +88,89 @@ msgstr "Anteriores"
 msgid "No projects yet."
 msgstr "Todavía no hay proyectos."
 
+msgid "(rich text / HTML)"
+msgstr "(texto con formato o HTML)"
+
+msgid "Add project"
+msgstr "Añadir proyecto"
+
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgid "Description"
+msgstr "Descripción"
+
+msgid "Edit"
+msgstr "Editar"
+
+msgid "Edit project"
+msgstr "Editar proyecto"
+
+msgid "End date"
+msgstr "Fecha de fin"
+
+msgid "Image URL"
+msgstr "Dirección de la imagen"
+
+msgid "Link"
+msgstr "Enlace"
+
+msgid "Manage projects and their status."
+msgstr "Los proyectos y su estado."
+
+msgid "Move"
+msgstr "Mover"
+
+msgid "Move to status"
+msgstr "Cambiar de estado"
+
+msgid "Order"
+msgstr "Orden"
+
+msgid "Published"
+msgstr "Publicado"
+
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+msgid "Start date"
+msgstr "Fecha de inicio"
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "Summary"
+msgstr "Resumen"
+
+msgid "Title"
+msgstr "Título"
+
+msgid "active"
+msgstr "activo"
+
+msgid "coordinator"
+msgstr "coordinador"
+
+msgid "draft"
+msgstr "borrador"
+
+msgid "e.g. European Commission"
+msgstr "p. ej. Comisión Europea"
+
+msgid "e.g. GA-101000000"
+msgstr "p. ej. GA-101000000"
+
+msgid "e.g. Horizon Europe"
+msgstr "p. ej. Horizonte Europa"
+
+msgid "e.g. SPLENT"
+msgstr "p. ej. SPLENT"
+
+msgid "partner"
+msgstr "socio"
+
+msgid "past"
+msgstr "terminado"
+
+msgid "Project partners"
+msgstr "Socios del proyecto"
